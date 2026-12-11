@@ -22,18 +22,18 @@
     "resume:fancy": "node scripts/build-resume.mjs fancy"
   },
   "dependencies": {
-    "@fontsource-variable/space-grotesk": "^5.3.0",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
     "@react-three/fiber": "^9.8.1",
-    "@react-three/postprocessing": "^3.1.2",
+    "@react-three/postprocessing": "^3.2.2",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "lucide-react": "^1.56.0",
-    "postprocessing": "^6.39.5",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.4",
-    "three": "^0.186.1",
-    "zustand": "^5.0.15"
+    "@vercel/speed-insights": "^2.1.1",
+    "lucide-react": "^1.88.0",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "three": "^0.187.0",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.0",
@@ -42,7 +42,7 @@
     "@testing-library/jest-dom": "^7.0.1",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.5",
-    "@types/react": "^19.2.18",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.7",
     "@vitejs/plugin-react": "^6.1.2",
     "eslint": "^10.12.0",
